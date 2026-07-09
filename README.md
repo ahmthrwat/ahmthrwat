@@ -1,63 +1,56 @@
-<div align="center">
+# Hi, I'm Ahmed Tharwat 👋
+### Software Engineer | Full-Stack .NET | AWS | BPM | OutSystems
 
-# Ahmed Tharwat
-### Technical Lead & Cloud-Native Architect
-**Specializing in Enterprise .NET Systems & OutSystems (ODC) Delivery**
+I am a Software Engineer and Technical Lead with a proven track record of designing, developing, and deploying resilient, enterprise-scale applications. My expertise lies in building secure, high-performance distributed systems using **.NET (C#, ASP.NET Core)** and cloud-native microservices, paired with a hybrid ability to accelerate time-to-market via **OutSystems (ODC)** low-code delivery.
 
-Riyadh, Saudi Arabia | ahm.thrwat@gmail.com
-
----
-</div>
-
-> **Executive Summary:** 
-> I am an enterprise-focused Software Engineer and Technical Lead with over a decade of experience driving digital transformation, microservices engineering, and workflow automation. I bring a unique hybrid capability to engineering leadership—architecting resilient, high-availability high-code backend platforms while strategically accelerating time-to-market using modern low-code frameworks.
+Based in Riyadh, Saudi Arabia, I specialize in digital transformation, workflow automation (**Camunda BPM**), identity architecture (**IAM/SSO**), and robust cloud-native operations.
 
 ---
 
-## 🏛️ Architectural Pillars & Expertise
+## 🛠️ Core Expertise & Architectural Philosophy
 
-*   **Enterprise Architecture & High Availability**
-    Led technical operations for major government platforms (e.g., Balady Digital Platform), ensuring continuous availability, establishing standardized corporate code templates, and managing containerized microservices on Kubernetes[cite: 1].
-*   **Identity & Access Management (IAM)**
-    Deep expertise designing centralized Single Sign-On (SSO) infrastructures utilizing OAuth2, OpenID Connect (OIDC), and SAML, including major migrations of legacy applications[cite: 1].
-*   **Process Automation & Distributed Systems**
-    Orchestrating complex, long-running corporate business workflows utilizing Camunda BPM/BPMN and message-driven architectures (RabbitMQ, NATS) to ensure decoupled system boundaries[cite: 1].
-
----
-
-## 🧰 The Hybrid Ecosystem
-
-### 💻 High-Code Backbone
-*   **Languages & Frameworks:** .NET, .NET Core, ASP.NET Core, C#, REST APIs, Microservices Architecture[cite: 1]
-*   **Databases & Search:** SQL Server, PostgreSQL, Oracle, Redis, Elasticsearch[cite: 1]
-*   **Cloud & DevOps:** AWS, Kubernetes, Linux, Nginx, Cloudflare CDN[cite: 1]
-
-### ⚡ Low-Code Velocity
-*   **Platform Mastery:** OutSystems (Certified ODC Associate Developer) for rapid enterprise application prototyping and agile delivery[cite: 1].
+- **Enterprise Backend Architecture:** Crafting scalable, maintainable, and highly available microservices and REST APIs utilizing the modern .NET ecosystem.
+- **Identity & Access Management (IAM):** Expert in securing distributed applications using centralized Single Sign-On (SSO), OAuth2, OpenID Connect (OIDC), and SAML migrations.
+- **Process Automation & Orchestration:** Streamlining complex government and corporate business workflows using Camunda BPM / BPMN and Microsoft Power Automate.
+- **Hybrid Engineering (High-Code & Low-Code):** Optimizing enterprise development pipelines by choosing the right tool for the job—whether writing highly optimized C# backend services or building rapid OutSystems apps.
+- **DevSecOps & Observability:** Eliminating application security vulnerabilities, implementing secure coding templates, and enhancing containerized system reliability on Kubernetes.
 
 ---
 
-## 🎯 Select Professional Milestones
+## 🧰 Tech Stack & Ecosystem
 
-*   ** Balady Digital Platform | Ministry of Municipal and Rural Affairs**
-    Enforced enterprise security standards, mitigated application vulnerabilities, and created standardized development architecture frameworks utilized across engineering teams[cite: 1].
-*   ** King Abdulaziz Center for National Dialogue (KACND)**
-    Designed core data schemas and automated complex internal operations, driving full-SDLC delivery of internal HR and Academy Management Systems[cite: 1].
-
----
-
-## 📜 Verified Credentials
-
-*   **AWS Certified Solutions Architect** – Associate[cite: 1]
-*   **Certified OutSystems Associate Developer** (ODC)[cite: 1]
-*   **Certified API Security Architect**[cite: 1]
-*   **Udacity Data Analyst Track**[cite: 1]
+| Layer / Domain | Technologies & Frameworks |
+| :--- | :--- |
+| **Backend & Core** | .NET Core / ASP.NET Core, C#, REST APIs, Microservices Architecture |
+| **Low-Code Delivery** | OutSystems (Certified ODC Associate Developer) |
+| **Identity & Security** | SSO, OAuth2, OpenID Connect (OIDC), SAML, API Security Architectures |
+| **Databases & Search** | SQL Server, PostgreSQL, Oracle, Redis, Elasticsearch |
+| **Messaging & Distributed Systems** | RabbitMQ, NATS |
+| **Cloud, DevOps & Automation** | AWS (Certified Solutions Architect), Kubernetes, Linux, Nginx, Cloudflare CDN, Camunda BPM |
+| **Frontend** | Angular, JavaScript, HTML, CSS |
 
 ---
 
-<div align="center">
-  
-### Let's Collaborate
-[Email Me](mailto:ahm.thrwat@gmail.com) • [View Technical Blueprints Below](#-featured-architectural-blueprints)
+## 💼 Core Professional Milestones
 
-</div>
+- **Balady Digital Platform (Ministry of Municipal and Rural Affairs):** Led the .NET Technical Operations team ensuring the high availability of massive enterprise government e-services. Standardized .NET/Visual Studio project templates to enforce organizational logging, security, and architectural best practices across teams.
+- **Enterprise-Wide IAM Migration:** Successfully migrated legacy, fragmented application architectures to a centralized authentication backbone utilizing modern token-based protocols.
+- **Diverse Domain Portfolio:** Over my career, I have architected and deployed core enterprise systems spanning **Government E-Services, HR & Training Management Systems, Restaurant POS & Online Ordering Platforms, and Construction ERP / Car Insurance pipelines.**
+
+---
+
+## 📜 Professional Certifications
+
+- **AWS Certified Solutions Architect – Associate**
+- **OutSystems Associate Developer (ODC)**
+- **API Security Architect**
+- **Udacity Data Analyst Track**
+
+---
+
+## 📫 Connect With Me
+
+- **Email:** [ahm.thrwat@gmail.com](mailto:ahm.thrwat@gmail.com)
+- **Location:** Riyadh, Saudi Arabia
+- **Languages:** Arabic (Native), English (Professional Working Proficiency)
+- **Core Focus:** Cloud-Native Topologies, Enterprise .NET, Digital Transformation, Workflow Orchestration.
