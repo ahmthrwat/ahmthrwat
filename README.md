@@ -1,19 +1,19 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Ahmed Tharwat 👋
+### Technical Lead & Cloud-Native Architect | .NET & OutSystems (ODC) Specialist
 
-### Senior Software Architect & Technical Leader
+I am a Software Engineer and Technical Lead with a proven track record of designing, developing, and deploying resilient, enterprise-scale applications. My expertise lies in building secure, high-performance distributed systems using **.NET (C#, ASP.NET Core)** and cloud-native microservices, paired with a hybrid ability to accelerate time-to-market via **OutSystems (ODC)** low-code delivery.
 
-With over two decades of professional experience in enterprise software engineering, I specialize in designing and building scalable, secure, and resilient distributed systems. My expertise lies at the intersection of robust backend architectures, automated process orchestration, and modern cloud-native topologies.
+Based in Riyadh, Saudi Arabia, I specialize in digital transformation, workflow automation (**Camunda BPM**), identity architecture (**IAM/SSO**), and robust cloud-native operations.
 
 ---
 
 ## 🛠️ Core Expertise & Architectural Philosophy
 
-I believe in building software that is maintainable, evolution-ready, and strictly aligned with business domains. My design decisions are driven by:
-
-- **Domain-Driven Design (DDD):** Aligning software design with complex business domains to ensure long-term maintainability.
-- **Microservices & Event-Driven Architecture:** Designing decoupled systems utilizing asynchronous messaging, event streaming, and robust API design (REST, gRPC).
-- **Process Orchestration:** Streamlining complex, long-running enterprise business processes through state machines and workflow engines.
-- **Security-by-Design:** Implementing Zero-Trust principles, secure token handling, and automated application security (AppSec) guardrails within the CI/CD pipeline.
+- **Enterprise Backend Architecture:** Crafting scalable, maintainable, and highly available microservices and REST APIs utilizing the modern .NET ecosystem.
+- **Identity & Access Management (IAM):** Expert in securing distributed applications using centralized Single Sign-On (SSO), OAuth2, OpenID Connect (OIDC), and SAML migrations.
+- **Process Automation & Orchestration:** Streamlining complex government and corporate business workflows using Camunda BPM / BPMN and Microsoft Power Automate.
+- **Hybrid Engineering (High-Code & Low-Code):** Optimizing enterprise development pipelines by choosing the right tool for the job—whether writing highly optimized C# backend services or building rapid OutSystems apps.
+- **DevSecOps & Observability:** Eliminating application security vulnerabilities, implementing secure coding templates, and enhancing containerized system reliability on Kubernetes.
 
 ---
 
@@ -21,43 +21,36 @@ I believe in building software that is maintainable, evolution-ready, and strict
 
 | Layer / Domain | Technologies & Frameworks |
 | :--- | :--- |
-| **Backend & Enterprise** | .NET Core / ASP.NET Core, C#, Entity Framework Core, SQL Server |
-| **Architecture & Workflow** | Camunda 8 (BPMN), CQRS, MediatR, Microservices, REST, gRPC |
-| **DevOps, Cloud & Security** | AWS, GitHub Actions, Docker, Linux, CI/CD Pipelines, OAuth2/OIDC |
-| **Emerging Tech** | Agentic AI, Autonomous Workflow Agents, Semantic Kernel |
+| **Backend & Core** | .NET Core / ASP.NET Core, C#, REST APIs, Microservices Architecture |
+| **Low-Code Delivery** | OutSystems (Certified ODC Associate Developer) |
+| **Identity & Security** | SSO, OAuth2, OpenID Connect (OIDC), SAML, API Security Architectures |
+| **Databases & Search** | SQL Server, PostgreSQL, Oracle, Redis, Elasticsearch |
+| **Messaging & Distributed Systems** | RabbitMQ, NATS |
+| **Cloud, DevOps & Automation** | AWS (Certified Solutions Architect), Kubernetes, Linux, Nginx, Cloudflare CDN, Camunda BPM |
+| **Frontend** | Angular, JavaScript, HTML, CSS |
 
 ---
 
-## 📌 Featured Architectural Blueprints (Showcase)
+## 💼 Core Professional Milestones
 
-Here is a curated selection of reference implementations demonstrating enterprise patterns, clean code, and modern automation workflows:
-
-### 1. 🚀 [Clean-Architecture-Enterprise-Blueprint](https://github.com/your-username/repo-name)
-A comprehensive, end-to-end backend blueprint showcasing modern .NET Core architecture applied to a complex business domain.
-- **Key Patterns:** Domain-Driven Design (DDD), CQRS with MediatR, FluentValidation, and Global Exception Handling.
-- **Data & Testing:** Clean EF Core migrations, automated auditing interceptors, optimized querying, alongside thorough unit and integration testing suites.
-
-### 2. ⚙️ [Distributed-Workflow-Orchestration](https://github.com/your-username/repo-name)
-A reference architecture proving how to decouple complex, multi-stage corporate business workflows using industry-standard engines.
-- **Key Capabilities:** Uses **Camunda 8** to orchestrate long-running asynchronous processes across background worker services.
-- **Documentation:** Features an embedded BPMN workflow diagram mapping out real-world system state boundaries directly to execution code.
-
-### 3. 🛡️ [DevSecOps-AI-Agent-Integration](https://github.com/your-username/repo-name)
-A forward-looking repository demonstrating the convergence of application security best practices and autonomous AI agent execution.
-- **Key Capabilities:** Implements semantic kernel/AI-agent workflows protected by strict OAuth2/JWT validation and rate-limiting.
-- **DevOps:** Includes a production-ready GitHub Actions pipeline managing automated linting, test suites, and continuous vulnerability scanning (Dependabot/Secret Scanning).
+- **Balady Digital Platform (Ministry of Municipal and Rural Affairs):** Led the .NET Technical Operations team ensuring the high availability of massive enterprise government e-services. Standardized .NET/Visual Studio project templates to enforce organizational logging, security, and architectural best practices across teams.
+- **Enterprise-Wide IAM Migration:** Successfully migrated legacy, fragmented application architectures to a centralized authentication backbone utilizing modern token-based protocols.
+- **Diverse Domain Portfolio:** Over my career, I have architected and deployed core enterprise systems spanning **Government E-Services, HR & Training Management Systems, Restaurant POS & Online Ordering Platforms, and Construction ERP / Car Insurance pipelines.**
 
 ---
 
-## 📈 Recent Technical Focus & Research
+## 📜 Professional Certifications
 
-I am continuously evolving my architectural toolset. Currently, my active areas of R&D and implementation include:
-- Designing **Agentic AI systems** capable of executing autonomous tasks within existing enterprise business workflows.
-- Implementing robust data governance models across distributed cloud data layers.
+- **AWS Certified Solutions Architect – Associate**
+- **OutSystems Associate Developer (ODC)**
+- **API Security Architect**
+- **Udacity Data Analyst Track**
 
 ---
 
-## 📫 Let's Connect
+## 📫 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- **Professional Focus:** Enterprise Architecture, Systems Design, Technical Leadership, and AppSec Strategy.
+- **Email:** [ahm.thrwat@gmail.com](mailto:ahm.thrwat@gmail.com)
+- **Location:** Riyadh, Saudi Arabia
+- **Languages:** Arabic (Native), English (Professional Working Proficiency)
+- **Core Focus:** Cloud-Native Topologies, Enterprise .NET, Digital Transformation, Workflow Orchestration.
